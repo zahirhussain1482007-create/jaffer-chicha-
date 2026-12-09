@@ -1,0 +1,487 @@
+{
+  "syncedAt": "2026-12-08T15:41:04.080Z",
+  "source": "coir_on_mrp.csv",
+  "count": 32,
+  "products": [
+    {
+      "id": "coir-on-capsule-organic",
+      "brand": "Coir On",
+      "name": "CAPSULE ORGANIC",
+      "series": "Cap Series",
+      "category": "RUBBERISED COIR",
+      "warrantyYears": 10,
+      "description": "RUBBERISED COIR mattress in the Cap Series.",
+      "features": [],
+      "highlights": [
+        "RUBBERISED COIR",
+        "Non-std >78x72: Rs.2075/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-dual-organic",
+      "brand": "Coir On",
+      "name": "DUAL ORGANIC",
+      "series": "Cap Series",
+      "category": "PU FOAM",
+      "warrantyYears": 7,
+      "description": "PU FOAM mattress in the Cap Series.",
+      "features": [],
+      "highlights": [
+        "PU FOAM",
+        "Non-std >78x72: Rs.1730/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-latex-plus",
+      "brand": "Coir On",
+      "name": "LATEX PLUS",
+      "series": "Cap Series",
+      "category": "LATEX FOAM",
+      "warrantyYears": 10,
+      "description": "LATEX FOAM mattress in the Cap Series.",
+      "features": [],
+      "highlights": [
+        "LATEX FOAM",
+        "Non-std >78x72: Rs.2535/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-memory-soft-euro-top",
+      "brand": "Coir On",
+      "name": "MEMORY SOFT (Euro Top)",
+      "series": "Cap Series",
+      "category": "POCKET SPRING",
+      "warrantyYears": 10,
+      "description": "POCKET SPRING mattress in the Cap Series.",
+      "features": [],
+      "highlights": [
+        "POCKET SPRING",
+        "Non-std >78x72: Rs.1680/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-oxy-plus-euro-top",
+      "brand": "Coir On",
+      "name": "OXY PLUS (Euro Top)",
+      "series": "Cap Series",
+      "category": "POCKET SPRING",
+      "warrantyYears": 10,
+      "description": "POCKET SPRING mattress in the Cap Series.",
+      "features": [],
+      "highlights": [
+        "POCKET SPRING",
+        "Non-std >78x72: Rs.2195/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-spine-support",
+      "brand": "Coir On",
+      "name": "SPINE SUPPORT",
+      "series": "Cap Series",
+      "category": "RUBBERISED COIR",
+      "warrantyYears": 7,
+      "description": "RUBBERISED COIR mattress in the Cap Series.",
+      "features": [],
+      "highlights": [
+        "RUBBERISED COIR",
+        "Non-std >78x72: Rs.1850/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-ambor-euro-top",
+      "brand": "Coir On",
+      "name": "AMBOR (Euro Top)",
+      "series": "Inter Series",
+      "category": "PU FOAM",
+      "warrantyYears": 5,
+      "description": "PU FOAM mattress in the Inter Series.",
+      "features": [],
+      "highlights": [
+        "PU FOAM",
+        "Non-std >78x72: Rs.865/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-ambor-pillow-top",
+      "brand": "Coir On",
+      "name": "AMBOR (Pillow Top)",
+      "series": "Inter Series",
+      "category": "PU FOAM",
+      "warrantyYears": 5,
+      "description": "PU FOAM mattress in the Inter Series.",
+      "features": [],
+      "highlights": [
+        "PU FOAM",
+        "Non-std >78x72: Rs.865/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-capsule-orthopedic",
+      "brand": "Coir On",
+      "name": "CAPSULE ORTHOPEDIC",
+      "series": "Inter Series",
+      "category": "PU FOAM",
+      "warrantyYears": 10,
+      "description": "PU FOAM mattress in the Inter Series.",
+      "features": [],
+      "highlights": [
+        "PU FOAM",
+        "Non-std >78x72: Rs.835/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-coir-o-bond",
+      "brand": "Coir On",
+      "name": "COIR O BOND",
+      "series": "Inter Series",
+      "category": "BONDED FOAM",
+      "warrantyYears": 5,
+      "description": "BONDED FOAM mattress in the Inter Series.",
+      "features": [],
+      "highlights": [
+        "BONDED FOAM",
+        "Non-std >78x72: Rs.835/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-cool-max-dc-et",
+      "brand": "Coir On",
+      "name": "COOL MAX DC (ET)",
+      "series": "Inter Series",
+      "category": "POCKET SPRING",
+      "warrantyYears": 7,
+      "description": "POCKET SPRING mattress in the Inter Series.",
+      "features": [],
+      "highlights": [
+        "POCKET SPRING",
+        "Non-std >78x72: Rs.1110/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-cool-max-dc-tt",
+      "brand": "Coir On",
+      "name": "COOL MAX DC (TT)",
+      "series": "Inter Series",
+      "category": "POCKET SPRING",
+      "warrantyYears": 7,
+      "description": "POCKET SPRING mattress in the Inter Series.",
+      "features": [],
+      "highlights": [
+        "POCKET SPRING",
+        "Non-std >78x72: Rs.995/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-flexy-iq",
+      "brand": "Coir On",
+      "name": "FLEXY IQ",
+      "series": "Inter Series",
+      "category": "PU FOAM",
+      "warrantyYears": 7,
+      "description": "PU FOAM mattress in the Inter Series.",
+      "features": [],
+      "highlights": [
+        "PU FOAM",
+        "Non-std >78x72: Rs.1130/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-gold-line",
+      "brand": "Coir On",
+      "name": "GOLD LINE",
+      "series": "Inter Series",
+      "category": "RUBBERISED COIR",
+      "warrantyYears": 5,
+      "description": "RUBBERISED COIR mattress in the Inter Series.",
+      "features": [],
+      "highlights": [
+        "RUBBERISED COIR",
+        "Non-std >78x72: Rs.860/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-granduer",
+      "brand": "Coir On",
+      "name": "GRANDUER",
+      "series": "Inter Series",
+      "category": "BONNEL SPRING",
+      "warrantyYears": 5,
+      "description": "BONNEL SPRING mattress in the Inter Series.",
+      "features": [],
+      "highlights": [
+        "BONNEL SPRING",
+        "Non-std >78x72: Rs.715/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-granduer-pillow-top",
+      "brand": "Coir On",
+      "name": "GRANDUER (Pillow Top)",
+      "series": "Inter Series",
+      "category": "BONNEL SPRING",
+      "warrantyYears": 5,
+      "description": "BONNEL SPRING mattress in the Inter Series.",
+      "features": [],
+      "highlights": [
+        "BONNEL SPRING",
+        "Non-std >78x72: Rs.785/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-latex-o-grand",
+      "brand": "Coir On",
+      "name": "LATEX O GRAND",
+      "series": "Inter Series",
+      "category": "RUBBERISED COIR",
+      "warrantyYears": 7,
+      "description": "RUBBERISED COIR mattress in the Inter Series.",
+      "features": [],
+      "highlights": [
+        "RUBBERISED COIR",
+        "Non-std >78x72: Rs.1025/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-latex-pro",
+      "brand": "Coir On",
+      "name": "LATEX PRO",
+      "series": "Inter Series",
+      "category": "LATEX FOAM",
+      "warrantyYears": 7,
+      "description": "LATEX FOAM mattress in the Inter Series.",
+      "features": [],
+      "highlights": [
+        "LATEX FOAM",
+        "Non-std >78x72: Rs.1190/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-latex-vita",
+      "brand": "Coir On",
+      "name": "LATEX VITA",
+      "series": "Inter Series",
+      "category": "RUBBERISED COIR",
+      "warrantyYears": 7,
+      "description": "RUBBERISED COIR mattress in the Inter Series.",
+      "features": [],
+      "highlights": [
+        "RUBBERISED COIR",
+        "Non-std >78x72: Rs.1325/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-ortho-care-plus",
+      "brand": "Coir On",
+      "name": "ORTHO CARE PLUS",
+      "series": "Inter Series",
+      "category": "BONDED FOAM",
+      "warrantyYears": 5,
+      "description": "BONDED FOAM mattress in the Inter Series.",
+      "features": [],
+      "highlights": [
+        "BONDED FOAM",
+        "Non-std >78x72: Rs.1125/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-platinum-plus",
+      "brand": "Coir On",
+      "name": "PLATINUM PLUS",
+      "series": "Inter Series",
+      "category": "RUBBERISED COIR",
+      "warrantyYears": 7,
+      "description": "RUBBERISED COIR mattress in the Inter Series.",
+      "features": [],
+      "highlights": [
+        "RUBBERISED COIR",
+        "Non-std >78x72: Rs.1125/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-rem-iq",
+      "brand": "Coir On",
+      "name": "REM IQ",
+      "series": "Inter Series",
+      "category": "RUBBERISED COIR",
+      "warrantyYears": 5,
+      "description": "RUBBERISED COIR mattress in the Inter Series.",
+      "features": [],
+      "highlights": [
+        "RUBBERISED COIR",
+        "Non-std >78x72: Rs.870/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-blooms-lite",
+      "brand": "Coir On",
+      "name": "BLOOMS LITE",
+      "series": "Economy Series",
+      "category": "PU FOAM",
+      "warrantyYears": 2,
+      "description": "PU FOAM mattress in the Economy Series.",
+      "features": [],
+      "highlights": [
+        "PU FOAM",
+        "Non-std >78x72: Rs.420/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-bounzy",
+      "brand": "Coir On",
+      "name": "BOUNZY",
+      "series": "Economy Series",
+      "category": "PU FOAM",
+      "warrantyYears": 5,
+      "description": "PU FOAM mattress in the Economy Series.",
+      "features": [],
+      "highlights": [
+        "PU FOAM",
+        "Non-std >78x72: Rs.690/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-calyx",
+      "brand": "Coir On",
+      "name": "CALYX",
+      "series": "Economy Series",
+      "category": "POCKET SPRING",
+      "warrantyYears": 3,
+      "description": "POCKET SPRING mattress in the Economy Series.",
+      "features": [],
+      "highlights": [
+        "POCKET SPRING",
+        "Non-std >78x72: Rs.685/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-capsule-duous",
+      "brand": "Coir On",
+      "name": "CAPSULE DUOUS",
+      "series": "Economy Series",
+      "category": "PU FOAM",
+      "warrantyYears": 5,
+      "description": "PU FOAM mattress in the Economy Series.",
+      "features": [],
+      "highlights": [
+        "PU FOAM",
+        "Non-std >78x72: Rs.580/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-endura",
+      "brand": "Coir On",
+      "name": "ENDURA",
+      "series": "Economy Series",
+      "category": "PU FOAM",
+      "warrantyYears": 1,
+      "description": "PU FOAM mattress in the Economy Series.",
+      "features": [],
+      "highlights": [
+        "PU FOAM",
+        "Non-std >78x72: Rs.360/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-judo",
+      "brand": "Coir On",
+      "name": "JUDO",
+      "series": "Economy Series",
+      "category": "BONDED FOAM",
+      "warrantyYears": 3,
+      "description": "BONDED FOAM mattress in the Economy Series.",
+      "features": [],
+      "highlights": [
+        "BONDED FOAM",
+        "Non-std >78x72: Rs.475/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-millennium-plus",
+      "brand": "Coir On",
+      "name": "MILLENNIUM PLUS",
+      "series": "Economy Series",
+      "category": "BONDED FOAM",
+      "warrantyYears": 3,
+      "description": "BONDED FOAM mattress in the Economy Series.",
+      "features": [],
+      "highlights": [
+        "BONDED FOAM",
+        "Non-std >78x72: Rs.665/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-neo-robust",
+      "brand": "Coir On",
+      "name": "NEO ROBUST",
+      "series": "Economy Series",
+      "category": "BONDED FOAM",
+      "warrantyYears": 3,
+      "description": "BONDED FOAM mattress in the Economy Series.",
+      "features": [],
+      "highlights": [
+        "BONDED FOAM",
+        "Non-std >78x72: Rs.645/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-silver-line",
+      "brand": "Coir On",
+      "name": "SILVER LINE",
+      "series": "Economy Series",
+      "category": "PU FOAM",
+      "warrantyYears": 2,
+      "description": "PU FOAM mattress in the Economy Series.",
+      "features": [],
+      "highlights": [
+        "PU FOAM",
+        "Non-std >78x72: Rs.450/sq.ft"
+      ],
+      "image": ""
+    },
+    {
+      "id": "coir-on-skyline-b",
+      "brand": "Coir On",
+      "name": "SKYLINE-B",
+      "series": "Economy Series",
+      "category": "BONNEL SPRING",
+      "warrantyYears": 5,
+      "description": "BONNEL SPRING mattress in the Economy Series.",
+      "features": [],
+      "highlights": [
+        "BONNEL SPRING",
+        "Non-std >78x72: Rs.600/sq.ft"
+      ],
+      "image": ""
+    }
+  ]
+}
